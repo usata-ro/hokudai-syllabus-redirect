@@ -27,20 +27,23 @@
 1. **リポジトリをクローン:**
    ```bash
    git clone [https://github.com/usata-ro/hokudai-syllabus-redirect.git](https://github.com/usata-ro/hokudai-syllabus-redirect.git)
-依存パッケージのインストール:
 
-Bash
-npm install
-開発サーバーの起動:
+2. **依存パッケージのインストール:**
 
-Bash
-npm run dev
+   ```bash
+   npm install
+   
+3. **開発サーバーの起動:**
+
+   ```bash
+   npm run dev
+
 バグ報告やプルリクエストはGitHubのIssueまたはPRにて受け付けています。
 
 ## ライセンス
 本プロジェクトは MIT License の下で公開されています。
 
-##　React + Viteについて
+## React + Viteについて
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
