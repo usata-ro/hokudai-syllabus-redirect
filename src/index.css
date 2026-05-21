@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* フォントの読み込みは import の後に書く */
+@import url("https://cdn.jsdelivr.net/npm/gen-interface-jp@latest/cdn/400.css");
+@import url("https://cdn.jsdelivr.net/npm/gen-interface-jp@latest/cdn/display-800.css");
+
+body {
+  font-family: "Gen-Interface", sans-serif;
+}
