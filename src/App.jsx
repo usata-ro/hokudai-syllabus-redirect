@@ -30,6 +30,22 @@ export default function App() {
     handleConvert(inputUrl);
   }, [inputUrl]);
 
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+
+    const year = params.get("year");
+    const id = params.get("id");
+    const lang = params.get("lang") || "1";
+
+    if (year && id) {
+      const autoUrl =
+        `http://syllabus01.academic.hokudai.ac.jp/Syllabi/Public/Syllabus/SylDetail.aspx` +
+        `?lct_year=${year}&lct_cd=${id}&langMode=${lang}`;
+
+      setInputUrl(autoUrl);
+    }
+  }, []);
+
   return (
     <div className="min-h-screen flex flex-col font-sans bg-[#fcfcfc] text-[#001C0C]">
       {/* ヘッダー */}
